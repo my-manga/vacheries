@@ -12,7 +12,7 @@ const cle = p => { let h = 5381; for (const c of p) h = (h * 33 ^ c.codePointAt(
 const majuscule = s => s && s[0].toLocaleUpperCase('fr') + s.slice(1);
 const net = (s, max) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, max).replace(/'/g, '’').trim();
 const polirRep = s => majuscule(net(s, MAX_REP).replace(/([^.])\.$/, '$1').trim());
-const polirQ = s => { s = majuscule(net(s, MAX_Q).replace(/\s+([?!…])/g, '$1')); return !s || /[?!…]$/.test(s) ? s : s.replace(/[.,;:\s]+$/, '').slice(0, MAX_Q - 1) + '?'; };
+const polirQ = s => { s = majuscule(net(s, MAX_Q).replace(/\s+([?!…])/g, '$1')); if (!s || /[?!…][^\p{L}\p{N}]*$/u.test(s)) return s; const [, a, fin] = s.match(/^(.*?)([^\p{L}\p{N}»)"]*)$/us); return a + (/[^\s.,;:]/.test(fin) ? '? ' + fin.trim() : '?'); };
 
 const lignes = (s = '') => s.split('\n').map(x => x.trim()).filter(Boolean);
 // Catégories, comme dans les autres jeux : a = entre adultes, b = les deux, k = P'tits tannants.

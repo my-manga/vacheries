@@ -78,7 +78,7 @@ b_idee: 'J’ai pas d’idée', idee: 'Inspire-toi de ça : « {idee} »',
 tordre_attente: 'On attend les autres vacheries.',
 tele_tordre: 'Inventez la question sur vos cells', tele_tordre_texte: 'Vous avez la réponse de quelqu’un d’autre. Soyez vaches.',
 // 3. on étale
-etale_titre: 'On étale ça', etale_sur: 'Vacherie {i} de {n}', demande: '{qui} demande à {nom}', on: 'On', repond: '{nom}', vache: 'la vache',
+etale_titre: 'On étale ça', etale_sur: 'Vacherie {i} de {n}', demande: '{qui} demande à {nom}', on: 'On', vache: 'la vache',
 lisez: 'Lisez-la à voix haute, avec le ton.',
 b_reponse: 'Voir la réponse', b_question: 'Question suivante', b_suivante: 'Vacherie suivante', b_vote: 'On vote', b_passer: 'Passer à la suite',
 // 4. le vote
@@ -87,11 +87,11 @@ vote_ok: 'Vote enregistré. Tu peux encore changer d’idée.', tele_voter: 'Vot
 charge: 'Les vacheries s’en viennent…',
 // 5. le dévoilement
 devoile: 'Qui a osé?', par: 'Vacherie signée {nom}', vraie: 'La vraie question', vraies: 'Les vraies questions', votes_de: 'Votes : {noms}', aucun_vote: 'Aucun vote', votes_n: '{n} vote|{n} votes',
-gagnante: 'La plus drôle', rien_ecrit: 'Personne a rien écrit. La vache est déçue.',
+gagnante: 'La plus drôle', gagnante_egal: 'Égalité! En voici une des {n}', rien_ecrit: 'Personne a rien écrit. La vache est déçue.',
 victime_pts: '{nom} encaisse {n} points pour s’être fait avoir.',
 // les points
 pointage: 'Pointage', b_manche: 'Manche suivante', b_finale: 'Voir le gagnant', b_points: 'Voir le pointage', b_suivant: 'Suivant', b_entrevue: 'Passer à la grande entrevue',
-mene: 'Tu mènes!', rang: 'T’es {n}e', gain: '+{n} cette manche.', gain_0: 'Aucun point cette fois.', total: 'Total : {n}',
+mene: 'Tu mènes!', egal_tete: 'Égalité en tête!', rang: 'T’es {n}e', gain: '+{n} cette manche.', gain_0: 'Aucun point cette fois.', total: 'Total : {n}',
 gagne: '{noms} gagne!', egalite: 'Égalité : {noms}!', et: ' et ',
 prix_langue: 'La pire langue sale', prix_victime: 'La victime de la soirée', prix_langue_n: '{n} vote pour ses vacheries|{n} votes pour ses vacheries', prix_victime_n: '{n} vote sur son dos|{n} votes sur son dos',
 palmares: 'Les pires vacheries de la soirée',
@@ -105,12 +105,13 @@ vote_de: '{nom} vote',
 // connexion
 version_j: 'Ton cell pis celui de l’hôte ont pas la même version du jeu. Rechargez la page sur les deux.', b_recharger: 'Recharger',
 version_h: '{noms} a une autre version du jeu. Recharge la page sur son cell.|{noms} ont une autre version du jeu. Rechargez la page sur leurs cells.',
+seul_texte: 'Le temps est arrêté. Ça repart dès que quelqu’un revient.', fin_seule: 'La partie est finie. Merci d’avoir joué!',
 hote_parti: 'On attend l’hôte', hote_parti2: 'L’appareil qui tient la partie est peut-être en veille. Ça reprend dès qu’il revient.',
 introuvable: 'Partie introuvable', introuvable2: 'Aucune partie ouverte avec le code {code}. Vérifie le code avec l’hôte.',
 b_reessayer: 'Réessayer', b_autre: 'Changer de code',
 fermee: 'L’hôte a fermé la partie', nom_pris: 'Quelqu’un s’appelle déjà {nom}', nom_pris2: 'Choisis un autre nom pour embarquer.', b_autre_nom: 'Changer de nom',
 plein: 'La partie est pleine', plein2: 'Le maximum est de 10 joueurs.',
-prochaine: 'T’écris à la prochaine manche', prochaine2: 'En attendant, tu vas pouvoir voter.',
+prochaine: 'T’écris à la prochaine manche', prochaine_partie: 'C’est la dernière manche. T’écris pas, mais tu votes!', prochaine2: 'En attendant, tu vas pouvoir voter.',
 reprendre_h: 'Ta partie {code} est encore ouverte.', reprendre_j: 'Tu étais dans la partie {code}.', reprendre_u: 'Votre partie sur un seul téléphone est pas finie.', b_reprendre: 'Reprendre',
 sur_h: 'Fermer la partie pour tout le monde?', sur_j: 'Quitter la partie?', b_oui: 'Oui, quitter', b_non: 'Non, on reste'
 },
@@ -133,7 +134,7 @@ Au tribunal|La juge
 En direct à la télé|L’animatrice
 À la radio du matin|L’animateur
 Au réveillon de Noël|Grand-maman
-Dans l’ascenseur|Un inconnu
+Dans l’ascenseur|La voisine du 4e
 Au zoo|Le gardien du zoo
 Dans l’avion|Le pilote
 Au dépanneur|Le caissier
@@ -144,7 +145,7 @@ Par-dessus la clôture|Le voisin
 Au concours de talents|Le jury
 Dans le taxi|Le chauffeur
 À la réunion de famille|Mon oncle
-Au camping|Le gars du terrain d’à côté
+Au camping|Le gardien du terrain
 À l’atelier du père Noël|Un lutin`,
 k: `Dans le bureau de la direction|La directrice
 Sur le bateau pirate|Le capitaine
