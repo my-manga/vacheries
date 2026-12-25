@@ -1,5 +1,5 @@
 /* La vache de Vacheries, la boss de ruelle : dessin original, tête seulement comme les autres mascottes de Folleries. */
-self.VacheriesDessin = titre => `<svg class="v-vache" viewBox="2 -10 296 288" role="img" aria-label="${titre}">
+self.VacheriesDessin = titre => `<svg class="v-vache fx-vit" viewBox="2 -10 296 288" role="img" aria-label="${titre}">
 <g stroke="#1a1016" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
 <ellipse cx="52" cy="130" rx="38" ry="20" transform="rotate(-18 52 130)" fill="#d8702f"/>
 <ellipse cx="248" cy="130" rx="38" ry="20" transform="rotate(18 248 130)" fill="#d8702f"/>

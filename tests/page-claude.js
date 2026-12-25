@@ -12,7 +12,7 @@ const room = { async join(nom) {
 function page(url = 'https://exemple.test/', claude = true) {
   const w = new JSDOM('<main id="app"></main>', { url, runScripts: 'outside-only', pretendToBeVisual: true }).window;
   if (claude) w.claude = { use: async n => n === 'room' ? room : null }; w.scrollTo = () => {}; w.TextEncoder = TextEncoder; w.TextDecoder = TextDecoder;
-  for (const f of ['lib/qrcode-generator-1.4.4.js', 'langues/fr-CA.js', 'js/reseau.js', 'js/dessin.js', 'js/moteur.js', 'js/vacheries.js']) w.eval(lire(f)); w.eval(`Vacheries.monter(document.getElementById('app'))`);
+  for (const f of ['lib/qrcode-generator-1.4.4.js', 'langues/fr-CA.js', 'langues/finition.fr-CA.js', 'js/finition.js', 'js/reseau.js', 'js/dessin.js', 'js/moteur.js', 'js/vacheries.js']) w.eval(lire(f)); w.eval(`Vacheries.monter(document.getElementById('app'))`);
   const q = s => w.document.querySelector(s);
   return { w, q, n: s => w.document.querySelectorAll(s).length, t: () => q('#app').textContent, h: () => q('#app').outerHTML, tap: (a, i) => { const b = q(`[data-a="${a}"]${i === undefined ? '' : `[data-i="${i}"]`}`); assert(b && !b.disabled, a + ' : ' + q('#app').textContent.slice(0, 200)); b.click(); }, form: (id, o) => { for (const k in o) { q('#' + k).value = o[k]; q('#' + k).dispatchEvent(new w.Event('input', { bubbles: true })); } q('#' + id).dispatchEvent(new w.Event('submit', { bubbles: true, cancelable: true })); } };
 }

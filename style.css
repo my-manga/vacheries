@@ -135,3 +135,9 @@ button.v-potin{cursor:pointer;touch-action:manipulation}
 /* l'en-tête : le nom du jeu et le bouton gardent leur place, c'est le nom du joueur qui se coupe */
 .v-marque,.v-haut .v-btn{flex:none}
 .vac [aria-busy=true]{opacity:.6}
+/* finition commune : les couleurs de Vacheries */
+.vac{--fx-accent:var(--jaune);--fx-sur-accent:var(--noir);--fx-carte:var(--papier);--fx-encre:var(--texte);--fx-creux:color-mix(in srgb,var(--texte) 7%,var(--papier));--fx-sol:var(--fond);--fx-alerte:var(--rouge);--fx-titre:var(--titre)}
+.v-petithero .v-vache{width:min(150px,40vw);margin-bottom:0}
+.v-bas .fx-jeton{vertical-align:middle}.v-bas .fx-votants{margin-top:6px}.v-votes-n{font-weight:800}
+
+.v-long .v-btn{white-space:nowrap;padding-inline:4px;font-size:clamp(13px,3.7vw,16px)}

@@ -41,7 +41,7 @@ async complete(url, r) {   // 4 joueurs, 4 manches dont la grande entrevue, tout
 async trois(url, r) { const [c] = await gang(3, url, r.ports); await partir(c[0], 7); assert.equal(await jouer(c[0], c, verif(c, c[0], 7)), 7); return '7 manches à 3 joueurs'; },
 async modes(url, r) {      // mêmes quatre choix que les autres jeux, code QR, 3 joueurs exigés, P'tits tannants
   const c = new Cell('Un', url, r.ports); await c.pret;
-  assert.deepEqual(await c.js(`[...document.querySelectorAll('.v-pile [data-a]')].map(b=>b.textContent)`), ['Jouer sur un seul téléphone', 'Créer une partie (écran télé)', 'Créer une partie, tout le monde sur son cell', 'Rejoindre avec un code']); assert.equal(await c.js(`document.querySelector('a.v-btn').href`), 'https://my-manga.github.io/folleries/');
+  assert.deepEqual(await c.js(`[...document.querySelectorAll('.fx-tuile b')].map(b=>b.textContent)`), ['Créer une partie', 'Rejoindre', 'Écran télé', 'Un seul cell']); assert.equal(await c.js(`document.querySelector('a.v-btn').href`), 'https://my-manga.github.io/folleries/');
   const code = await c.creer(), lu = await lireQR(c); assert.equal(lu, url + '?c=' + code); const g = [c];
   for (const n of ['Deux', 'Trois']) { assert(await c.js(`document.querySelector('[data-a=h_partir]').disabled`)); const d = new Cell(n, lu, r.ports); await d.pret; assert.equal(await d.js(`document.querySelector('#n-code').value`), code); await d.remplir({ 'n-nom': n }, 'f-joindre'); g.push(d); await jusqua(() => c.voit(g.length + ' joueurs')); }
   await c.tap('h_cat', 'k'); await jusqua(() => g[1].voit('P’tits tannants')); await partir(c); const adulte = [UI.questions.a, UI.scenes.a].join('\n').split('\n').map(x => x.split('|')[0]);

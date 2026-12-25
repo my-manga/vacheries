@@ -53,7 +53,7 @@ e_joindre: 'Pas capable de rejoindre la partie. Vérifie Internet pis réessaie.
 ouverture: 'On ouvre la barrière…', connexion: 'On cherche la partie {code}…',
 // salon
 salon_titre: 'Fais embarquer ta gang',
-salon_qr: 'Scannez ce code avec votre cell, ou allez sur {site}, touchez « Rejoindre avec un code » pis entrez :', qr: 'Code QR pour rejoindre la partie',
+salon_qr: 'Scannez avec votre cell, ou allez sur {site} pis entrez ce code :', qr: 'Code QR pour rejoindre la partie',
 code_de: 'Code : {code}', garder_tele: 'Gardez cet écran ouvert et allumé pendant toute la partie.', garder_cell: 'Garde ton cell allumé avec cette page ouverte : c’est lui qui tient la partie.',
 salon_prive: 'Les autres ouvrent cette même page, touchent « Rejoindre avec un code » pis entrent :',
 b_inviter: 'Envoyer l’invitation', invite: 'Viens jouer à {titre}! Code : {code}', copie: 'Lien copié!',
