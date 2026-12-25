@@ -124,7 +124,7 @@ const retour = () => btn('accueil', 'menu', 'v-petit v-clair');
 const erreur = () => S.err ? `<p class="v-err" role="alert">${t(S.err)}</p>` : '';
 const hero = (a, b = '') => `<div class="v-hero">${VACHE(esc(brut('mascotte')))}${a}${b}</div>`;
 const puces = (pl, coche) => `<ul class="v-puces">${pl.map(p => `<li class="${p.g ? 'v-absent' : coche && !p.ok ? 'v-pasfait' : ''}">${esc(p.n)}${coche && p.ok ? ' ✓' : ''}</li>`).join('')}</ul>`;
-const etiquette = s => `<p class="v-etiq"><span>${t('manche_sur', { i: s.qn, n: s.tot })}</span><b class="v-m${s.m}">${t(s.m === 3 ? 'finale' : 'mult', { n: s.m })}</b></p>`;
+const etiquette = s => `<p class="v-etiq"><span>${t('manche_sur', { i: s.qn, n: s.tot })}</span><b class="v-m${+s.m || 1}">${t(s.m === 3 ? 'finale' : 'mult', { n: s.m })}</b></p>`;
 const minuterie = () => `<div class="v-minut"><div class="v-barre"><i id="n-barre"></i></div><span data-l="t"></span></div>`;
 const choixLongueur = (a, v) => `<fieldset class="v-long"><legend>${t('longueur')}</legend>${LONGUEURS.map(n => `<button type="button" class="v-btn v-petit ${v === n ? 'v-sel' : 'v-pale'}" aria-pressed="${v === n}" data-a="${a}" data-i="${n}">${t('manches_n', { n })}</button>`).join('')}</fieldset>`;
 const choixCategorie = (a, v = 'a') => `<fieldset class="v-long"><legend>${t('categorie')}</legend>${CATEGORIES.map(c => `<button type="button" class="v-btn v-petit ${v === c ? 'v-sel' : 'v-pale'}" aria-pressed="${v === c}" data-a="${a}" data-i="${c}">${t('cat_' + c)}</button>`).join('')}<p>${t('cat_' + v + '_texte')}</p></fieldset>`;

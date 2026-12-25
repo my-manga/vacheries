@@ -17,11 +17,11 @@ const polirQ = s => { s = majuscule(net(s, MAX_Q).replace(/\s+([?!…])/g, '$1')
 const lignes = (s = '') => s.split('\n').map(x => x.trim()).filter(Boolean);
 // Catégories, comme dans les autres jeux : a = entre adultes, b = les deux, k = P'tits tannants.
 const deCategorie = (o, cat) => [...lignes(o.b), ...lignes(o[cat])].map(x => x.split('|'));
+// Les jamais vues d'abord, au hasard; ensuite celles qui sont sorties il y a le plus longtemps.
 function piger(questions, n, vues = [], r = Math.random) {
-  let libres = questions.filter(x => !vues.includes(cle(x[0]))), gardees = vues;
-  if (libres.length < n) { libres = questions; const ici = new Set(questions.map(x => cle(x[0]))); gardees = vues.filter(k => !ici.has(k)); }
-  const pigees = melanger(libres, r).slice(0, n);
-  return { pigees, vues: gardees.concat(pigees.map(x => cle(x[0]))) };
+  const rang = new Map(vues.map((k, i) => [k, i])), age = x => rang.get(cle(x[0])) ?? -1;
+  const pigees = melanger(melanger(questions, r).sort((a, b) => age(a) - age(b)).slice(0, n), r), prises = new Set(pigees.map(x => cle(x[0])));
+  return { pigees, vues: vues.filter(k => !prises.has(k)).concat([...prises]) };
 }
 
 /* Un cercle : chacun tord la réponse du suivant. Personne tombe sur lui-même, et deux joueurs peuvent pas se tordre l'un l'autre.

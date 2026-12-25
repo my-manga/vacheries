@@ -180,7 +180,6 @@ C’est quoi ta devise dans la vie?
 Qu’est-ce que tu cries quand tu comptes un but?
 C’est quoi le titre du livre sur ta vie?
 Qu’est-ce que tu marmonnes en dormant?
-C’est quoi ton mot de passe?
 Qu’est-ce que t’as dit en recevant ta médaille d’or?
 C’est quoi ton excuse quand t’arrives en retard?
 Qu’est-ce que t’as répondu au premier ministre?
@@ -214,7 +213,6 @@ Qu’est-ce que tu fais avec les restants du souper?|Je les mange en cachette
 Pourquoi tu te lèves la nuit?|Pour aller voir dans le frigidaire
 Qu’est-ce que tu dis quand tu te cognes l’orteil?|Ayoye, pas encore!
 Comment tu plies un drap contour?|Je fais une boule
-Où tu caches les cadeaux de Noël?|En dessous du lit
 Qu’est-ce que tu fais quand t’entends un maringouin la nuit?|J’allume la lumière pis je le cherche
 Comment tu manges un biscuit à deux étages?|Je l’ouvre pis je lèche le milieu
 Qu’est-ce que t’apportes toujours en camping?|Une lampe de poche pis des guimauves
@@ -325,7 +323,6 @@ Qu’est-ce que tu fais quand la laveuse se met à sauter?|Je m’assois dessus
 Qu’est-ce que tu dis quand tu te rappelles plus d’un nom?|Hey, salut toi!
 Qu’est-ce que tu fais avec du linge qui traîne à terre?|Je le sens avant
 Qu’est-ce que tu fais de tes journées au chalet?|Rien, en bobettes
-Où tu notes tes mots de passe?|Sur un papier collé en dessous du clavier
 Qu’est-ce que tu fais quand le souper brûle?|Je commande du poulet
 Comment tu montes un meuble en boîte?|Sans les instructions
 Qu’est-ce que tu fais avec les vis de trop?|Je dis rien à personne
