@@ -128,3 +128,5 @@ button.v-potin{cursor:pointer;touch-action:manipulation}
 .v-pop{animation:v-pop .38s ease-out}
 @media (max-width:360px){.v-gros .v-mots{font-size:23px}.v-geant{font-size:42px}}
 @media (prefers-reduced-motion:reduce){.v-pop{animation:none}.v-barre i{transition:none}}
+/* Changer de jeu */
+.v-jeux .v-btn small{display:block;margin-top:3px;font-weight:700;font-size:14px;opacity:.85}

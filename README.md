@@ -28,6 +28,7 @@ La dernière manche est la **grande entrevue** : deux réponses de la même pers
 - `langues/fr-CA.js` : tous les textes, le titre, les questions, les lieux et les idées. Autre langue : copier, traduire, changer la clé, ajouter une ligne `<script>`.
 - `js/moteur.js` : règles, sans affichage. `js/vacheries.js` : écrans et déroulement, `Vacheries.monter(element, { langue, quitter })`. `js/dessin.js` : la vache, la boss de ruelle, et `icone.svg` pour l’onglet. `VERSION` est à changer quand les échanges entre cells ou l'ordre des lieux changent.
 - `js/reseau.js`, `js/orthographe.js`, `lib/fr-mots-v1.txt` : copies exactes de Niaiseries. `lib/mots-blagues-v1.txt` : copie, plus « balloune ».
+- « Changer de jeu » : l'hôte (ou le cell qu'on se passe) amène la gang dans un autre jeu de Folleries, même code et mêmes noms, sans refaire les invitations. `js/groupe.js` et `langues/groupe.fr-CA.js` sont des copies communes à tous les jeux; la liste des jeux vient de `groupe.json`, dans le dépôt folleries. Sans cette liste, pas de bouton. Caché sur une page Claude.
 - `js/correction.js` : copie de Niaiseries, corrigée pour les verbes (« je les mange » devenait « je les manges »).
 - `SITE_PUBLIC` dans `js/vacheries.js` : l'adresse du site.
 - `lib/` : MQTT.js 5.17.0 (MIT), qrcode-generator 1.4.4 (MIT), liste de mots CC BY-SA 4.0 (voir la licence à côté).
