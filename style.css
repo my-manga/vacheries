@@ -1,0 +1,130 @@
+/* Look de Vacheries : rose de museau, taches de vache, étiquettes d'oreille jaunes. La question est noire, la réponse est rose. Tout est sous .vac. */
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.vac{--fond:light-dark(#ff9cc0,#4a0f33);--tache:light-dark(#ff88b2,#3b0a28);--encre:light-dark(#20121c,#ffe9f1);--papier:light-dark(#ffffff,#2a0a1e);--texte:light-dark(#20121c,#fff1f6);--doux:light-dark(#6a4a5c,#e3b3c8);--trait:light-dark(#20121c,#ff9cc0);
+--noir:#20121c;--rose:#ff9cc0;--jaune:#ffd400;--rouge:#ff4b2b;--bouton:light-dark(#20121c,#ff9cc0);--surbouton:light-dark(#ffffff,#20121c);--err:light-dark(#b3142a,#ffb3bd);--titre:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
+position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;box-sizing:border-box;background:var(--fond);color:var(--encre);font:500 17px/1.45 Karla,system-ui,sans-serif;padding:14px max(16px,calc(50vw - 270px)) 40px;overflow-x:clip}
+.vac::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--tache);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 520'%3E%3Cpath d='M20 60c30-40 90-30 100 10s-20 50-40 80-60 20-72-20 0-52 12-70zM300 20c40-16 84 10 78 52s-50 34-70 60-60 6-62-36 24-64 54-76zM190 250c30-30 70-10 74 24s-36 40-44 74-54 34-66 0 10-72 36-98zM20 380c36-20 76 6 70 44s-40 26-56 52-40-6-42-38 6-46 28-58zM330 370c30-10 60 20 50 54s-40 30-60 20-30-62 10-74z'/%3E%3C/svg%3E");-webkit-mask:var(--m) 0 0/400px 520px;mask:var(--m) 0 0/400px 520px}
+.vac *{box-sizing:border-box;min-width:0}
+.vac :is(h1,h2,p,ul,ol){margin:0;padding:0}
+.vac :is(h1,h2),.v-marque,.v-geant,.v-rang{font-family:var(--titre);font-weight:400;line-height:1.08}
+.vac h1{font-size:54px;font-size:clamp(50px,16vw,78px)}
+.vac h2{font-size:27px}
+.vac .v-h2{margin:22px 0 14px}
+.v-serre{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}.v-serre small{font:700 16px/1.2 Karla,system-ui,sans-serif}
+.v-haut{display:flex;align-items:center;gap:8px;min-height:44px;margin-bottom:12px}
+.v-marque{font-size:22px;margin-right:auto}
+.v-moi-puce{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v-hero{text-align:center;padding:6px 0 16px}
+.v-hero p{max-width:23em;margin:8px auto 0;font-size:18px;font-weight:700}
+.v-hero h2{margin-top:10px}
+.vac .v-gagnant{font-size:42px;overflow-wrap:anywhere;margin-top:6px}
+.v-vache{display:block;width:min(250px,62vw);height:auto;margin:0 auto 4px}
+.v-carte{background:var(--papier);color:var(--texte);border-radius:24px;padding:18px;margin:14px 0}
+.v-carte h2+p,.v-carte p+p{margin-top:8px}
+.v-pile{display:grid;gap:12px;margin:16px 0}
+.v-duo{display:flex;gap:10px;margin-top:14px}.v-duo>*{flex:1 1 0}
+.v-btn{display:block;width:100%;min-height:56px;padding:12px 20px;border:0;border-radius:18px;background:var(--bouton);color:var(--surbouton);font:800 18px/1.2 Karla,system-ui,sans-serif;white-space:normal;cursor:pointer;touch-action:manipulation}
+.v-carte .v-btn,.v-carte .v-inviter,.vac>.v-btn{margin-top:16px}
+.v-duo .v-btn{margin-top:0}
+.v-btn:active{transform:scale(.98)}
+.v-btn:disabled{opacity:.4;cursor:not-allowed}
+.v-pale{background:var(--papier);color:var(--texte);box-shadow:inset 0 0 0 3px var(--trait)}
+.vac .v-sel{background:var(--jaune);color:var(--noir);box-shadow:inset 0 0 0 3px var(--noir)}
+.v-clair{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.v-petit{width:auto;min-height:44px;padding:8px 16px;font-size:16px;border-radius:14px}
+.vac .v-centre{margin:12px auto 0}
+a.v-btn{text-align:center;text-decoration:none}
+.vac :focus-visible{outline:4px solid var(--rouge);outline-offset:2px}
+.vac :is(label,legend){display:block;font-weight:800;margin:14px 0 6px;padding:0}
+.vac :is(input,textarea){display:block;width:100%;min-height:54px;padding:12px 14px;border:3px solid var(--trait);border-radius:14px;background:light-dark(#fff,#1d0614);color:var(--texte);font:700 19px/1.35 Karla,system-ui,sans-serif;resize:none}
+.vac .v-code{text-transform:uppercase;letter-spacing:2px}
+.vac ::placeholder{color:var(--doux);font-weight:500;opacity:1}
+.v-err{color:var(--err);font-weight:800;margin-top:10px!important}
+.v-long{border:0;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.v-long legend{float:left;width:100%}
+.v-long .v-btn{flex:1 1 76px;margin-top:0;padding:8px 6px;font-size:15px}
+.v-long p{flex:1 1 100%;font-size:15px}
+.v-reglages{margin-bottom:18px}
+.v-joueur{display:flex;gap:8px;margin-top:10px}
+.v-carte .v-x{flex:0 0 54px;margin:0;padding:0;font-size:26px}
+.vac details ol{padding-left:22px;margin:12px 0}.vac details li{margin:8px 0}
+.vac summary{cursor:pointer;font-weight:800;min-height:28px}
+.v-menu{color:var(--doux);font-size:15px}
+.v-reprise,.v-sur{box-shadow:0 0 0 4px var(--jaune)}
+.v-note{margin:14px 0!important;text-align:center;font-weight:700}
+.v-hote{display:flex;justify-content:center;margin-top:22px}
+.v-etiq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:800}
+.v-etiq b{background:var(--jaune);color:var(--noir);border-radius:8px;padding:4px 10px}
+.v-etiq .v-m1{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.v-minut{display:flex;align-items:center;gap:12px;margin:12px 0;font-weight:700}
+.v-minut span{flex:none;min-width:7.2em;text-align:right;font-variant-numeric:tabular-nums}
+.v-barre{flex:1;height:14px;border-radius:7px;overflow:hidden;background:var(--papier)}
+.v-barre i{display:block;height:100%;width:100%;background:var(--noir);transition:width 1s linear}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .v-barre i{background:var(--rose)}}:root[data-theme=dark] .v-barre i{background:var(--rose)}
+/* écrire */
+.v-lieux+.v-dit,textarea+.v-dit{margin-top:18px}
+.vac .v-question{font:400 23px/1.2 var(--titre);margin:18px 0 10px}
+.v-lieux{border:0;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.v-lieux legend{margin:0 0 8px}
+.v-lieux button{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;min-height:48px;padding:9px 14px;border:0;border-radius:12px;background:transparent;color:inherit;box-shadow:inset 0 0 0 2px var(--doux);font:500 16px/1.25 Karla,system-ui,sans-serif;text-align:left;cursor:pointer;touch-action:manipulation}
+.v-lieux b{font-weight:800}.v-lieux small{font-size:15px}
+.vac .v-idee{margin-top:14px!important;padding:12px 14px;border-radius:12px;background:var(--jaune);color:var(--noir);font-weight:700}
+/* une vacherie : le lieu sur une étiquette d'oreille, la question en noir, la réponse en rose */
+.v-potin{position:relative;display:block;width:100%;background:var(--papier);color:var(--texte);border:0;border-radius:24px;padding:16px 16px 18px;font:500 16px/1.35 Karla,system-ui,sans-serif;text-align:left}
+button.v-potin{cursor:pointer;touch-action:manipulation}
+.v-lieu{display:table;max-width:100%;background:var(--jaune);color:var(--noir);font-weight:800;font-size:16px;line-height:1.2;border-radius:6px 6px 12px 12px;padding:7px 14px 8px 30px;margin:0 0 12px -4px;transform:rotate(-1.5deg);position:relative}
+.v-lieu::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:9px;margin-top:-5px;border-radius:50%;background:var(--noir)}
+.v-dit{display:table;max-width:92%;border-radius:20px;padding:10px 16px 12px;margin-top:10px}
+.v-dit small{display:block;font-size:15px;font-weight:700;line-height:1.25;margin-bottom:3px}
+.v-mots{display:block;font-weight:800;font-size:19px;line-height:1.25;overflow-wrap:anywhere}
+.v-q{background:var(--noir);color:#fff;border-bottom-left-radius:4px}
+.v-r{background:var(--rose);color:var(--noir);border-bottom-right-radius:4px;margin-left:auto}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .v-q{background:#fff;color:#20121c}}:root[data-theme=dark] .v-q{background:#fff;color:#20121c}
+.v-gros{min-height:260px;padding:20px 18px 24px;border-radius:30px}
+.v-gros .v-mots{font:400 27px/1.18 var(--titre)}
+.v-gros .v-lieu{font-size:18px}
+.v-liste{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;list-style:none}
+.v-liste+:is(.v-btn,.v-puces,.v-hote){margin-top:22px}
+.v-choisie{box-shadow:0 0 0 6px var(--jaune),0 0 0 9px var(--noir)}
+.v-tienne{background:transparent;color:inherit;box-shadow:inset 0 0 0 3px currentColor}
+.v-tienne .v-r{background:#fff;color:var(--noir)}
+.v-tag{display:block;font-size:16px;font-weight:800;margin-bottom:8px}
+.v-creux{padding:0;background:transparent;margin-top:6px}
+.v-gagne{box-shadow:0 0 0 6px var(--jaune)}
+.v-ruban{display:block;font:400 21px/1.1 var(--titre);margin-bottom:12px}
+.v-bas{display:block;margin-top:10px}
+.v-pts{display:inline-block;background:var(--jaune);color:var(--noir);border-radius:7px;padding:2px 8px;font-weight:800;white-space:nowrap}
+.v-vraie{display:block;margin-top:12px;padding-top:10px;border-top:3px dotted var(--doux)}.v-vraie>*{display:block}
+.vac>.v-potin{margin-top:14px}
+/* gens et points */
+.v-puces{display:flex;flex-wrap:wrap;gap:8px;list-style:none;justify-content:center}
+.v-puces li{background:var(--bouton);color:var(--surbouton);font-weight:800;border-radius:12px;padding:7px 14px;overflow-wrap:anywhere}
+.v-puces :is(.v-absent,.v-pasfait){background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.v-puces .v-absent{text-decoration:line-through}
+.v-inviter{text-align:center}
+#n-qr{width:230px;margin:0 auto 12px;background:#fff;padding:14px;border-radius:14px;border:3px solid var(--noir)}#n-qr svg{display:block;width:100%;height:auto}
+.v-inviter p{overflow-wrap:anywhere}
+.vac .v-codegros{font:400 34px/1.1 var(--titre);color:var(--noir);background:var(--jaune);border-radius:10px 10px 22px 22px;text-align:center;padding:16px 6px;margin-top:14px;letter-spacing:.03em}
+.v-passe{text-align:center;padding:64px 0 48px;font-size:19px;font-weight:700}
+.v-geant{font-size:50px;overflow-wrap:anywhere;margin:12px 0 20px!important}
+.v-tableau{list-style:none;display:grid;gap:4px;margin-top:12px!important}
+.v-tableau li{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:12px;font-weight:700}
+.v-tableau .v-premier{background:var(--noir);color:#fff;font-size:20px}
+.v-tableau .v-moi{box-shadow:inset 0 0 0 3px var(--rose)}
+.v-rang{flex:0 0 1.5em;font-size:20px}.v-nom{flex:1;overflow-wrap:anywhere}.v-tot{white-space:nowrap;font-variant-numeric:tabular-nums}
+.v-prix{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.v-prix li{background:var(--jaune);color:var(--noir);border-radius:8px 8px 24px 24px;padding:16px 16px 18px;text-align:center}
+.v-prix :is(span,b,small){display:block;overflow-wrap:anywhere}.v-prix span{font-weight:700}.v-prix b{font:400 29px/1.1 var(--titre);margin:6px 0}.v-prix small{font-size:15px}
+/* l'écran télé */
+.vac.v-tele{padding:22px max(24px,calc(50vw - 540px)) 40px;font-size:20px}
+.v-tele :is(.v-h2,.v-minut,.v-etiq){font-size:clamp(21px,2.4vw,30px)}.v-tele .v-serre small{font-size:clamp(18px,2vw,26px)}
+.v-tele .v-gros{min-height:46vh;padding:34px 38px 40px}
+.v-tele .v-gros .v-mots{font-size:clamp(32px,4.4vw,58px)}.v-tele .v-gros :is(small,.v-lieu){font-size:clamp(18px,2vw,27px)}
+.v-tele .v-hero h2{font-size:clamp(32px,4.4vw,56px)}.v-tele .v-hero p{font-size:clamp(20px,2.2vw,28px)}
+.v-tele .v-puces li{font-size:clamp(18px,2vw,24px)}.v-tele .v-gagnant{font-size:clamp(46px,7vw,92px)}
+.v-tele .v-codegros{font-size:clamp(34px,5vw,60px)}.v-tele #n-qr{flex:none;width:clamp(200px,19vw,330px);margin-bottom:0}
+@media (min-width:860px){.v-deux{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}.v-deux .v-vache{width:100%;max-width:400px}.v-tele .v-inviter{display:flex;gap:22px;align-items:center;text-align:left}.v-tele .v-reglages{display:grid;grid-template-columns:1fr 1fr;gap:18px}.v-tele .v-liste{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+@keyframes v-pop{0%{transform:scale(.8) rotate(-2deg);opacity:0}70%{transform:scale(1.03)}100%{transform:none;opacity:1}}
+.v-pop{animation:v-pop .38s ease-out}
+@media (max-width:360px){.v-gros .v-mots{font-size:23px}.v-geant{font-size:42px}}
+@media (prefers-reduced-motion:reduce){.v-pop{animation:none}.v-barre i{transition:none}}
