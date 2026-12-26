@@ -3,32 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vacheries</title>
-<meta name="claude:search" content="Vacheries est un jeu de party en français québécois pour 3 à 10 joueurs. Chacun répond à une question ordinaire, puis quelqu’un d’autre invente une fausse question qui rend la réponse folle. La gang vote pour la plus drôle. Se joue avec un cell par personne et un code de partie, sur un écran télé, ou sur un seul cell qu’on se passe. Look rose et taches de vache, avec une vache rousse à casquette croche. Jeu de soirée, jeu de questions détournées entre amis.">
-<meta name="theme-color" content="#ff9cc0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Karla:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="icone.svg">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="finition.css">
-<style>body{margin:0;background:#ff9cc0}@media (prefers-color-scheme:dark){body{background:#4a0f33}}</style>
+<title>Vacheries s’appelle maintenant Moqueries</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://my-manga.github.io/moqueries/">
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;padding:24px;background:#ff9cc0;color:#20121c;font:700 20px/1.4 system-ui,sans-serif}a{color:inherit}@media (prefers-color-scheme:dark){body{background:#4a0f33;color:#ffe9f1}}</style>
 </head>
 <body>
-<main id="app"></main>
-<noscript>Vacheries a besoin de JavaScript pour fonctionner.</noscript>
-<script src="lib/qrcode-generator-1.4.4.js"></script>
-<script src="langues/fr-CA.js"></script>
-<script src="js/reseau.js"></script>
-<script src="langues/groupe.fr-CA.js"></script>
-<script src="js/groupe.js"></script>
-<script src="langues/finition.fr-CA.js"></script>
-<script src="js/finition.js"></script>
-<script src="js/orthographe.js"></script>
-<script src="js/correction.js"></script>
-<script src="js/dessin.js"></script>
-<script src="js/moteur.js"></script>
-<script src="js/vacheries.js"></script>
-<script>Vacheries.monter(document.getElementById('app'));</script>
+<p>Vacheries s’appelle maintenant Moqueries.<br><a id="aller" href="../moqueries/">Ouvrir Moqueries</a></p>
+<script>
+/* L'ancienne adresse du jeu. Elle garde les vieux liens et les vieux codes QR bons : le code de la partie (?c=…) suit,
+   comme la partie à reprendre, les questions déjà vues et la gang qui change de jeu. Ne pas effacer ce dépôt. */
+(() => {
+  const AVANT = 'vacheries', APRES = 'moqueries';
+  for (const n of ['localStorage', 'sessionStorage']) try {
+    const b = self[n];
+    for (const k of Object.keys(b)) if (k.startsWith(AVANT + '-')) { const c = APRES + k.slice(AVANT.length); if (b.getItem(c) == null) b.setItem(c, b.getItem(k)); b.removeItem(k); }
+    const s = JSON.parse(b.getItem('folleries-suite')); if (s?.jeu === AVANT) b.setItem('folleries-suite', JSON.stringify({ ...s, jeu: APRES }));
+  } catch {}
+  const u = new URL('../' + APRES + '/' + location.search + location.hash, location.href).href;
+  document.getElementById('aller').href = u;
+  (self.FOLLERIES_ALLER || (x => location.replace(x)))(u);
+})();
+</script>
+<noscript>Moqueries a besoin de JavaScript pour fonctionner.</noscript>
 </body>
 </html>
